@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Clicker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Pizza Clicker</h1>
+      <p>Build the ultimate slice empire.</p>
+    </header>
+
+    <section class="stats">
+      <div>
+        <span class="label">Pizzas</span>
+        <span id="pizza-count" class="value">0</span>
+      </div>
+      <div>
+        <span class="label">Per Click</span>
+        <span id="per-click" class="value">1</span>
+      </div>
+      <div>
+        <span class="label">Per Second</span>
+        <span id="per-second" class="value">0</span>
+      </div>
+    </section>
+
+    <section class="click-area">
+      <button id="pizza-button" class="pizza-button" aria-label="Bake a pizza">
+        <span class="emoji">🍕</span>
+        <span class="cta">Bake Pizza</span>
+      </button>
+    </section>
+
+    <section class="upgrades">
+      <h2>Upgrades</h2>
+      <div class="upgrade-list" id="upgrade-list"></div>
+    </section>
+
+    <section class="log" aria-live="polite">
+      <h2>Kitchen Log</h2>
+      <ul id="log-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
