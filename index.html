@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Clicker Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1>Simple Clicker Game</h1>
+      <p class="subtitle">Tap the cookie, buy upgrades, and watch your score grow.</p>
+
+      <section class="scoreboard" aria-live="polite">
+        <p><strong>Score:</strong> <span id="score">0</span></p>
+        <p><strong>Points / click:</strong> <span id="per-click">1</span></p>
+        <p><strong>Auto points / sec:</strong> <span id="auto-rate">0</span></p>
+      </section>
+
+      <button id="click-btn" class="click-btn" type="button">🍪 Click Me!</button>
+
+      <section class="upgrades">
+        <h2>Upgrades</h2>
+        <button id="buy-click-upgrade" type="button">Boost Click (+1) — Cost: <span id="click-cost">10</span></button>
+        <button id="buy-auto-upgrade" type="button">Auto Clicker (+1/sec) — Cost: <span id="auto-cost">25</span></button>
+      </section>
+
+      <button id="reset-btn" class="reset-btn" type="button">Reset Progress</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
